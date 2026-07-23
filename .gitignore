@@ -1,0 +1,35 @@
+# Virtual environments and Python caches
+.venv/
+venv/
+env/
+**/__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Generated analysis outputs
+demo_outputs/
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Local configuration and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Editors and local agent files
+.vscode/
+.idea/
+.agents/
+*.swp
+*.swo
+*~
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,141 @@
+{
+  "run_started_utc": "2026-07-23T13:14:32.348110+00:00",
+  "run_completed_utc": "2026-07-23T13:14:50.506985+00:00",
+  "duration_seconds": 18.159343200000876,
+  "dataset_dimensions": {
+    "tracks": {
+      "rows": 170653,
+      "columns": 20
+    },
+    "artist_features": {
+      "rows": 28680,
+      "columns": 15
+    },
+    "genre_features": {
+      "rows": 2973,
+      "columns": 15
+    },
+    "year_features": {
+      "rows": 100,
+      "columns": 14
+    },
+    "artist_genres": {
+      "rows": 28680,
+      "columns": 17
+    }
+  },
+  "tables_created": 15,
+  "visuals_created": 10,
+  "regression_metrics": [
+    {
+      "feature_set": "Audio Only",
+      "model": "Linear Regression",
+      "MAE": 13.111816740321743,
+      "RMSE": 16.30796883664837,
+      "R2": 0.4442210021178916
+    },
+    {
+      "feature_set": "Audio Only",
+      "model": "Ridge Regression",
+      "MAE": 13.111892280479019,
+      "RMSE": 16.307971424088272,
+      "R2": 0.4442208257568887
+    },
+    {
+      "feature_set": "Extended",
+      "model": "Linear Regression",
+      "MAE": 7.982047812056616,
+      "RMSE": 10.730849559622424,
+      "R2": 0.7593584599436454
+    },
+    {
+      "feature_set": "Extended",
+      "model": "Ridge Regression",
+      "MAE": 7.9821140703164115,
+      "RMSE": 10.730853256152706,
+      "R2": 0.7593582941526914
+    }
+  ],
+  "best_model": {
+    "feature_set": "Extended",
+    "model": "Linear Regression",
+    "R2_unrounded": 0.7593584599436454
+  },
+  "feature_order": [
+    "acousticness",
+    "danceability",
+    "energy",
+    "instrumentalness",
+    "liveness",
+    "loudness",
+    "speechiness",
+    "tempo",
+    "valence"
+  ],
+  "five_seed_validation_status": [
+    {
+      "seed_model_index": 0,
+      "seed_name": "Piano Concerto No. 3 in D Minor, Op. 30: III. Finale. Alla breve",
+      "passed": true
+    },
+    {
+      "seed_model_index": 19611,
+      "seed_name": "Dakiti",
+      "passed": true
+    },
+    {
+      "seed_model_index": 50000,
+      "seed_name": "Working on the Highway",
+      "passed": true
+    },
+    {
+      "seed_model_index": 100000,
+      "seed_name": "Don't Let Love Get You Down",
+      "passed": true
+    },
+    {
+      "seed_model_index": 150000,
+      "seed_name": "Built To Last",
+      "passed": true
+    }
+  ],
+  "five_seed_validation_passed": true,
+  "artifacts": [
+    "generated_outputs/tables/dataset_overview.csv",
+    "generated_outputs/tables/missing_values.csv",
+    "generated_outputs/tables/descriptive_statistics.csv",
+    "generated_outputs/tables/categorical_summary.csv",
+    "generated_outputs/tables/duplicate_summary.csv",
+    "generated_outputs/tables/decade_summary.csv",
+    "generated_outputs/tables/decade_explicit_multiindex.csv",
+    "generated_outputs/tables/genre_decade_popularity_pivot.csv",
+    "generated_outputs/tables/correlation_matrix.csv",
+    "generated_outputs/tables/popularity_correlations.csv",
+    "generated_outputs/tables/regression_metrics.csv",
+    "generated_outputs/tables/regression_coefficients.csv",
+    "generated_outputs/tables/regression_prediction_sample.csv",
+    "generated_outputs/tables/recommendation_examples.csv",
+    "generated_outputs/tables/recommendation_validation.csv",
+    "generated_outputs/figures/tracks_by_decade.png",
+    "generated_outputs/figures/audio_feature_trends_by_year.png",
+    "generated_outputs/figures/popularity_distribution.png",
+    "generated_outputs/figures/popularity_by_decade_boxplot.png",
+    "generated_outputs/figures/correlation_heatmap.png",
+    "generated_outputs/figures/energy_loudness_scatter.html",
+    "generated_outputs/figures/energy_loudness_scatter.png",
+    "generated_outputs/figures/regression_actual_vs_predicted.png",
+    "generated_outputs/figures/regression_residuals.png",
+    "generated_outputs/figures/regression_coefficients.png",
+    "generated_outputs/run_summary.json"
+  ],
+  "accepted_artifacts_checked": [
+    "models/best_popularity_model.joblib",
+    "models/recommender_scaler.joblib",
+    "models/nearest_neighbors_recommender.joblib",
+    "models/recommender_features.json",
+    "models/recommender_catalog.csv"
+  ],
+  "rebuilt_model_artifacts": [],
+  "REBUILD_MODELS": false,
+  "OVERWRITE_ACCEPTED_MODELS": false
+}

@@ -1,0 +1,6 @@
+dataset,rows,columns
+tracks,170653,20
+artist_features,28680,15
+genre_features,2973,15
+year_features,100,14
+artist_genres,28680,17

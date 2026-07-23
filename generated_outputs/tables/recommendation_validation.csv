@@ -1,0 +1,6 @@
+seed_model_index,seed_id,seed_name,seed_artists,requested_top_n,self_match_free,normalized_duplicate_free,exact_top_n,finite_similarity,consecutive_rank,deterministic,passed
+0,4BJqT0PrAfrxzMOxytFOIz,"Piano Concerto No. 3 in D Minor, Op. 30: III. Finale. Alla breve","['Sergei Rachmaninoff', 'James Levine', 'Berliner Philharmoniker']",10,True,True,True,True,True,True,True
+19611,47EiUVwUp4C9fGccaPuUCS,Dakiti,"['Bad Bunny', 'Jhay Cortez']",10,True,True,True,True,True,True,True
+50000,1n16ZEz2uuWO1Dx01dVWua,Working on the Highway,['Bruce Springsteen'],10,True,True,True,True,True,True,True
+100000,2GOnaGFMVPMYqRNRteDw3h,Don't Let Love Get You Down,['Archie Bell & The Drells'],10,True,True,True,True,True,True,True
+150000,0736w0GUZoRcKXXx3oyirg,Built To Last,['Tom Petty and the Heartbreakers'],10,True,True,True,True,True,True,True
